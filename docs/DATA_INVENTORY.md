@@ -21,7 +21,7 @@ are included. Reference outputs test software behavior, not predictive superiori
 | `examples/test_run/expected/records.json` | 15,097 | 18 generic paired analytic records from procedural image conditions. |
 | `examples/test_run/expected/checks.json` | 1,199 | Generated execution counts, fallback counts, shot and interval checks. |
 | `examples/test_run/expected/provenance.json` | 570 | Recorded reference runtime, processor, operating system, versions and tolerances; no personal paths. |
-| `docs/USER_MANUAL.pdf` | 52,090 | Original manual rendered locally from USER_MANUAL.md with tools/render_manual.py. |
+| `docs/USER_MANUAL.pdf` | 52,253 | Original manual rendered locally from USER_MANUAL.md with tools/render_manual.py. |
 
 ## Supporting source and metadata
 

@@ -767,7 +767,11 @@ The sdist includes these assets; the wheel does not include the test run.
 
 Numeric comparisons use relative tolerance 5e-4 and absolute tolerance 2e-8.
 Coverage allows one observation at the smallest held-out budget (1/128) near a
-tied boundary. Strings, shapes, identifiers and fit statuses must match exactly.
+tied boundary. W1 allows an absolute difference of 1e-4, because it integrates
+a step-function empirical CDF and last-bit floating-point differences between
+platforms moved it by up to 5e-5 in CI runs on Linux, macOS and Windows. A
+failing run lists every mismatched column, not only the first.
+Strings, shapes, identifiers and fit statuses must match exactly.
 PNG hashes protect stored reference figures; regenerated figures are checked
 for successful rendering and their numerical source tables are compared.
 Raster bytes and runtime are not compared across library/platform versions.

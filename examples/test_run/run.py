@@ -40,6 +40,12 @@ LEVELS = (.02, .12)
 N_CAL, N_TEST = 48, 128
 ZERO_TOL = 1e-14
 RTOL, ATOL = 5e-4, 2e-8
+# Column-specific absolute tolerances. Coverage can move by one held-out
+# observation (1/128) near a tied bound. W1 integrates a step-function
+# empirical CDF on a grid that contains sample quantiles, so last-bit
+# floating-point differences between platforms can move a grid point across a
+# step; cross-platform runs changed W1 by up to 5e-5.
+COLUMN_ATOL = {'coverage99': 1/128+ATOL, 'w1': 1e-4}
 INPUTS = ('inputs/synthetic.csv', 'inputs/gradient.csv',
           'inputs/checkerboard.csv', 'inputs/disk.csv')
 TABLES = ('fits.csv', 'workflow.csv', 'interpolation.csv', 'curves.csv')
@@ -227,19 +233,28 @@ def compare_json(expected, actual, path='root'):
         assert actual == expected, path
 
 
-def compare_tables(expected, actual):
-    assert list(expected.columns) == list(actual.columns)
-    assert expected.shape == actual.shape
+def table_mismatches(expected, actual, label):
+    """Compare every column and return the mismatches, so one run reports all."""
+    assert list(expected.columns) == list(actual.columns), label
+    assert expected.shape == actual.shape, label
+    problems = []
     for column in expected:
-        if pd.api.types.is_integer_dtype(expected[column]):
-            np.testing.assert_array_equal(actual[column], expected[column], err_msg=column)
-        elif pd.api.types.is_numeric_dtype(expected[column]):
-            # Coverage can move by one held-out observation near a tied bound.
-            atol = 1/128+ATOL if column == 'coverage99' else ATOL
-            np.testing.assert_allclose(actual[column], expected[column], rtol=RTOL,
-                                       atol=atol, equal_nan=True, err_msg=column)
-        else:
-            assert expected[column].fillna('').tolist() == actual[column].fillna('').tolist(), column
+        try:
+            if pd.api.types.is_integer_dtype(expected[column]):
+                np.testing.assert_array_equal(actual[column], expected[column], err_msg=column)
+            elif pd.api.types.is_numeric_dtype(expected[column]):
+                np.testing.assert_allclose(actual[column], expected[column], rtol=RTOL,
+                                           atol=COLUMN_ATOL.get(column, ATOL), equal_nan=True, err_msg=column)
+            else:
+                assert expected[column].fillna('').tolist() == actual[column].fillna('').tolist(), column
+        except AssertionError as exc:
+            problems.append(f'{label}, column {column}: {str(exc).strip()}')
+    return problems
+
+
+def compare_tables(expected, actual, label='table'):
+    problems = table_mismatches(expected, actual, label)
+    assert not problems, '\n'.join(problems)
 
 
 def main():
@@ -254,16 +269,23 @@ def main():
         with tempfile.TemporaryDirectory(prefix='qnoisefit-example-') as temporary:
             target = ROOT if args.write_reference else Path(temporary)
             generate_inputs(target)
+            problems = []
             if not args.write_reference:
                 for name in INPUTS:
-                    compare_tables(pd.read_csv(ROOT/name), pd.read_csv(target/name))
+                    problems += table_mismatches(pd.read_csv(ROOT/name), pd.read_csv(target/name), name)
             checks = workflow(target, target/'expected')
             if not args.write_reference:
                 for name in TABLES:
-                    compare_tables(pd.read_csv(ROOT/'expected'/name), pd.read_csv(target/'expected'/name))
+                    problems += table_mismatches(pd.read_csv(ROOT/'expected'/name),
+                                                 pd.read_csv(target/'expected'/name), 'expected/'+name)
                 for name in ('checks.json', 'records.json'):
-                    compare_json(json.loads((ROOT/'expected'/name).read_text()),
-                                 json.loads((target/'expected'/name).read_text()))
+                    try:
+                        compare_json(json.loads((ROOT/'expected'/name).read_text()),
+                                     json.loads((target/'expected'/name).read_text()), name)
+                    except AssertionError as exc:
+                        problems.append(f'expected/{name}: {exc}')
+                if problems:
+                    raise AssertionError(f'{len(problems)} comparison(s) outside tolerance:\n'+'\n'.join(problems))
                 for name in FIGURES:
                     # Renderers may change PNG bytes; numerical plot sources are
                     # checked above, while reference PNG integrity is SHA-checked.
@@ -274,7 +296,8 @@ def main():
                 'processor': platform.processor(), 'logical_cpus': os.cpu_count(),
                 'python': platform.python_version(), 'blas_threads': 1,
                 'dependencies': {n: importlib.metadata.version(n) for n in ('numpy', 'scipy', 'pandas', 'matplotlib')},
-                'tolerances': {'rtol': RTOL, 'atol': ATOL, 'coverage_atol': 1/128+ATOL},
+                'tolerances': {'rtol': RTOL, 'atol': ATOL, 'coverage_atol': COLUMN_ATOL['coverage99'],
+                               'w1_atol': COLUMN_ATOL['w1']},
                 'purpose': 'Software regression example; not evidence of universal predictive superiority'}
             if args.write_reference:
                 write_json(ROOT/'expected/provenance.json', provenance)

@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "source_sha256": "389819e305f82d7c0158cd75ed9e3394ba3f3c7c2ea745de1978ecdb430c3f26",
+  "source_sha256": "c0d3ced275518e1d2caebf0d81f1f9d85c72afa00ebde0ff7cea90bdf66077e3",
   "pages": 22,
   "files": {
     "docs/USER_MANUAL.pdf": {
-      "sha256": "3d156b700117488ad46f4a00ee6fbaee58031bc517ab9529a37b9e6d6cec328a",
-      "bytes": 52090,
+      "sha256": "4e2802014e14067df8f2d7bc809b41163912cef1ef90df5b2d50afb2afe06a05",
+      "bytes": 52253,
       "origin": "Rendered locally from docs/USER_MANUAL.md by tools/render_manual.py"
     }
   }

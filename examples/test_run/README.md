@@ -49,7 +49,10 @@ assets; review its changes rather than using it to dismiss a regression.
   mixture's coverage/size comparison. These visualize the stored tables.
 
 Relative numeric tolerance is 5e-4, absolute tolerance 2e-8. Coverage permits
-one observation at the smallest test budget (1/128) near ties. Column layouts,
+one observation at the smallest test budget (1/128) near ties. W1 permits an
+absolute difference of 1e-4: it integrates a step-function empirical CDF, and
+last-bit floating-point differences between platforms moved it by up to 5e-5 in
+CI runs on Linux, macOS and Windows. Column layouts,
 identifiers, counts, categorical values and fit statuses must match. Null ratios
 are used when held-out q99 is zero. Raster bytes can vary by renderer: reference
 PNG integrity is hash-checked, regenerated figures must render, and their numeric
