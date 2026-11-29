@@ -3,6 +3,7 @@ message: "If you use QNoiseFit, please cite this software."
 type: software
 title: "QNoiseFit: a general toolkit for modeling bounded quantum-noise errors"
 version: 0.3.0
+doi: "10.5281/zenodo.24662260"
 date-released: 2026-11-29
 license: MIT
 repository-code: "https://github.com/olataani/qnoisefit"

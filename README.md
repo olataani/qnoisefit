@@ -1,5 +1,7 @@
 # QNoiseFit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24662260.svg)](https://doi.org/10.5281/zenodo.24662260)
+
 QNoiseFit is Ola Al-Ta'ani's general Python toolkit for statistical modeling
 of bounded quantum-noise errors. Version **0.3.0** is a research software release.
 It separates physical noise, error definitions, fitted laws and evaluation.
@@ -223,9 +225,26 @@ See [release verification](docs/RELEASE_CHECKS.md).
 
 ## Citing
 
-Ola Al-Ta'ani. **QNoiseFit: a general toolkit for modeling bounded quantum-noise
-errors**, version 0.3.0. Machine-readable citation metadata is in
-[CITATION.cff](CITATION.cff). Cite the software version used and, when available,
-its accompanying paper separately. If you use an archived release, cite its DOI.
+If you use QNoiseFit in your work, please cite it:
+
+Ola Al-Ta'ani (2026). **QNoiseFit: a general toolkit for modeling bounded
+quantum-noise errors**, version 0.3.0. Zenodo.
+https://doi.org/10.5281/zenodo.24662260
+
+```bibtex
+@software{altaani_qnoisefit_2026,
+  author    = {Al-Ta'ani, Ola},
+  title     = {{QNoiseFit}: a general toolkit for modeling bounded quantum-noise errors},
+  version   = {0.3.0},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24662260},
+  url       = {https://github.com/olataani/qnoisefit}
+}
+```
+
+When the accompanying paper is published, please cite it as well. Citation
+metadata is also in [CITATION.cff](CITATION.cff) (the "Cite this repository"
+button).
 
 MIT © 2026 Ola Al-Ta'ani.
