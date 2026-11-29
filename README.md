@@ -62,6 +62,44 @@ See [the general notebook](examples/QNoiseFit_general.ipynb),
 [API notes](docs/API.md)
 and [data inventory](docs/DATA_INVENTORY.md).
 
+## Where QNoiseFit can be used
+
+QNoiseFit works with any error that lies between 0 and 1. It can simulate the
+noise with its built-in channels, or work from paired ideal and noisy outputs,
+or from a bounded error sample produced by your own simulator or quantum
+hardware. Examples:
+
+- **Quantum image processing:** errors in amplitude-encoded images under
+  amplitude damping, phase damping, phase flip and depolarizing noise
+  (built-in application).
+- **Quantum machine learning:** how the outputs or scores of quantum
+  classifiers, kernels and autoencoders change under noise. The calibration,
+  ranking and crossing-probability tools accept bounded scores, for example in
+  anomaly or fraud detection.
+- **State preparation and data encoding:** fidelity loss of encoding circuits
+  at different noise strengths.
+- **Variational and sampling algorithms:** total-variation distance between
+  ideal and noisy or finite-shot measurement distributions, for example in VQE,
+  QAOA or sampling circuits.
+- **Noise-model and device studies:** comparing channels, noise locations and
+  strengths, and predicting error distributions at strengths that were not
+  simulated or measured.
+- **Error-mitigation assessment:** comparing error distributions, including
+  their upper tails, before and after mitigation.
+- **Quantum communication:** fidelity of states sent through damping,
+  dephasing or depolarizing channels.
+- **Reliability statements:** 99% prediction bounds, tolerance bounds and
+  bootstrap intervals, for claims such as "the error stays below x for 99% of
+  inputs".
+- **Teaching:** showing how noise type and strength change error
+  distributions.
+- **Beyond quantum computing:** the statistical part accepts any
+  one-dimensional sample on [0, 1], such as normalized errors, proportions or
+  similarity scores.
+
+No single fitted family is best in every application. Compare the candidate
+laws on your own held-out data.
+
 ## Comprehensive test run
 
 From the checkout or unpacked sdist, with QNoiseFit installed:
