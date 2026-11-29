@@ -1,0 +1,22 @@
+{
+  "package_version": "0.3.0",
+  "seed": 2026112701,
+  "runtime_seconds": 29.226,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "logical_cpus": 4,
+  "python": "3.12.16",
+  "blas_threads": 1,
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2"
+  },
+  "tolerances": {
+    "rtol": 0.0005,
+    "atol": 2e-08,
+    "coverage_atol": 0.00781252
+  },
+  "purpose": "Software regression example; not evidence of universal predictive superiority"
+}

@@ -1,0 +1,650 @@
+[
+  {
+    "schema_version": "1.0",
+    "input_id": "gradient",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "amplitude_damping",
+        "probability": 0.02
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.9414340221634232
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.0585659778365768
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "gradient/amplitude_damping/0.02"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "gradient",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "amplitude_damping",
+        "probability": 0.12
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.6849532272333697
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.3150467727666303
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "gradient/amplitude_damping/0.12"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "gradient",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "depolarizing",
+        "probability": 0.02
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.8977588442032018
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.10224115579679816
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "gradient/depolarizing/0.02"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "gradient",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "depolarizing",
+        "probability": 0.12
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.5117837396850458
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.48821626031495424
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "gradient/depolarizing/0.12"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "gradient",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "phase_damping",
+        "probability": 0.02
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.9630920057249805
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.03690799427501945
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "gradient/phase_damping/0.02"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "gradient",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "phase_damping",
+        "probability": 0.12
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.790876394777198
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.20912360522280204
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "gradient/phase_damping/0.12"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "checkerboard",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "amplitude_damping",
+        "probability": 0.02
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.950820254999984
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.049179745000015984
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "checkerboard/amplitude_damping/0.02"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "checkerboard",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "amplitude_damping",
+        "probability": 0.12
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.7286804792252606
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.2713195207747394
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "checkerboard/amplitude_damping/0.12"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "checkerboard",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "depolarizing",
+        "probability": 0.02
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.8862070054345672
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.11379299456543279
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "checkerboard/depolarizing/0.02"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "checkerboard",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "depolarizing",
+        "probability": 0.12
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.4724718170472449
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.5275281829527552
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "checkerboard/depolarizing/0.12"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "checkerboard",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "phase_damping",
+        "probability": 0.02
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.9605225024999839
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.03947749750001606
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "checkerboard/phase_damping/0.02"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "checkerboard",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "phase_damping",
+        "probability": 0.12
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.7783632391724373
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.22163676082756267
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "checkerboard/phase_damping/0.12"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "disk",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "amplitude_damping",
+        "probability": 0.02
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.9363957587049508
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.06360424129504916
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "disk/amplitude_damping/0.02"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "disk",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "amplitude_damping",
+        "probability": 0.12
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.6612879916719787
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.3387120083280213
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "disk/amplitude_damping/0.12"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "disk",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "depolarizing",
+        "probability": 0.02
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.8683495774311183
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.1316504225688817
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "disk/depolarizing/0.02"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "disk",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "depolarizing",
+        "probability": 0.12
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.4159107032137863
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.5840892967862137
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "disk/depolarizing/0.12"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "disk",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "phase_damping",
+        "probability": 0.02
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.9605283750826258
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.039471624917374215
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "disk/phase_damping/0.02"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "input_id": "disk",
+    "application": "procedural_images",
+    "condition": {
+      "channel": {
+        "name": "phase_damping",
+        "probability": 0.12
+      },
+      "location": {
+        "after_operation": 0,
+        "description": "after_preparation"
+      },
+      "representation": "density",
+      "shots": null,
+      "channel_seed": 0,
+      "shot_seed": 1,
+      "qubit_order": "least_significant_first"
+    },
+    "ideal_output_summary": {
+      "fidelity": 1.0
+    },
+    "noisy_output_summary": {
+      "fidelity": 0.778553940833481
+    },
+    "error": {
+      "definition": "fidelity_change",
+      "values": [
+        0.22144605916651905
+      ]
+    },
+    "metadata": {
+      "error_definition": "fidelity_change",
+      "dataset": "disk/phase_damping/0.12"
+    }
+  }
+]

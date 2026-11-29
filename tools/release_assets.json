@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "source_sha256": "389819e305f82d7c0158cd75ed9e3394ba3f3c7c2ea745de1978ecdb430c3f26",
+  "pages": 22,
+  "files": {
+    "docs/USER_MANUAL.pdf": {
+      "sha256": "3d156b700117488ad46f4a00ee6fbaee58031bc517ab9529a37b9e6d6cec328a",
+      "bytes": 52090,
+      "origin": "Rendered locally from docs/USER_MANUAL.md by tools/render_manual.py"
+    }
+  }
+}

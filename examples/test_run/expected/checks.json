@@ -1,0 +1,56 @@
+{
+  "seed": 2026112701,
+  "dataset_count": 22,
+  "fit_count": 220,
+  "families": [
+    "empirical",
+    "kde",
+    "beta",
+    "rmk",
+    "ola",
+    "power",
+    "topp_leone",
+    "kumaraswamy",
+    "mk",
+    "logit_normal"
+  ],
+  "workflow_conditions": 18,
+  "interpolation_source_levels": [
+    0.02,
+    0.12
+  ],
+  "interpolation_target": 0.07,
+  "shot_count": 4096,
+  "shot_tv_to_analytic": 0.10495836951801714,
+  "prediction_bound": {
+    "bound": 0.3871920254910949,
+    "order": 128,
+    "support_only": false,
+    "coverage": 0.99,
+    "guarantee": "marginal exchangeable prediction"
+  },
+  "tolerance_bound": {
+    "bound": 1.0,
+    "order": null,
+    "support_only": true,
+    "content": 0.99,
+    "confidence": 0.95
+  },
+  "held_mean_bootstrap": {
+    "estimate": 0.0899141062437642,
+    "lower": 0.08534315659876329,
+    "upper": 0.09497332434517046,
+    "confidence": 0.95,
+    "repetitions": 40,
+    "groups": 512,
+    "sampling_unit": "independent synthetic draw",
+    "method": "group percentile bootstrap",
+    "seed": 2026119701
+  },
+  "fit_status_counts": {
+    "empirical": 22,
+    "ok": 171,
+    "shared_boundary_fallback": 9,
+    "shared_small_or_constant_fallback": 18
+  }
+}

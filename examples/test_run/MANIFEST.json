@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "seed": 2026112701,
+  "files": {
+    "inputs/synthetic.csv": {
+      "sha256": "9c379eaadc84472aed01cd6ae61b60e5896dfa7d27defc66014d72752ddf77c3",
+      "bytes": 151291,
+      "origin": "Generated locally by examples/test_run/run.py; no external data"
+    },
+    "inputs/gradient.csv": {
+      "sha256": "487e4be7cbdc644a855d73223bceb44b08a0e4693d43a68a0ac61c84abcca985",
+      "bytes": 4816,
+      "origin": "Generated locally by examples/test_run/run.py; no external data"
+    },
+    "inputs/checkerboard.csv": {
+      "sha256": "8033c7dda996e2bd55cb2787e4aa704e86e6559a5bb91900f2282cf5936ab9a5",
+      "bytes": 512,
+      "origin": "Generated locally by examples/test_run/run.py; no external data"
+    },
+    "inputs/disk.csv": {
+      "sha256": "57c21564fb89f82ccedb3173eb989d4be6dad2e1f86c9f07bf2ae83b17f10158",
+      "bytes": 512,
+      "origin": "Generated locally by examples/test_run/run.py; no external data"
+    },
+    "expected/fits.csv": {
+      "sha256": "0f733a89ec93698a4aa71dde7f75ec42f9b2e3e1d8b7ca3a88865853ebfc5923",
+      "bytes": 34392,
+      "origin": "Generated locally by examples/test_run/run.py; no external data"
+    },
+    "expected/workflow.csv": {
+      "sha256": "1491e4ad7754b8340d8283e8c2740c89f28eab6a7f325c81e5f3d49c910cb03b",
+      "bytes": 2910,
+      "origin": "Generated locally by examples/test_run/run.py; no external data"
+    },
+    "expected/interpolation.csv": {
+      "sha256": "2b383d109983f58eeba32a971a3244e52d5c40790250e385d679e8868c4e64c4",
+      "bytes": 1762,
+      "origin": "Generated locally by examples/test_run/run.py; no external data"
+    },
+    "expected/curves.csv": {
+      "sha256": "e2d57494f7a6fb87e11d443c4b9d9b2b8bcb00e1d8c744f9616452699601e974",
+      "bytes": 234386,
+      "origin": "Generated locally by examples/test_run/run.py; no external data"
+    },
+    "expected/procedural_images.png": {
+      "sha256": "bc184164b4fea37b10eeae7317c14a695698142559e6155b8a3551d461fd8c77",
+      "bytes": 6969,
+      "origin": "Generated locally by examples/test_run/run.py; no external data"
+    },
+    "expected/distribution_fits.png": {
+      "sha256": "0d9b9d64e673d848c273d4ebe59da607d581e7e0d792e88a1d13ccbff5a3f166",
+      "bytes": 71084,
+      "origin": "Generated locally by examples/test_run/run.py; no external data"
+    },
+    "expected/tail_diagnostics.png": {
+      "sha256": "62dc783f8491292db1d41e64acab60e676195d71229b1757b8a18e87ca5a64e4",
+      "bytes": 37207,
+      "origin": "Generated locally by examples/test_run/run.py; no external data"
+    },
+    "expected/records.json": {
+      "sha256": "48d32bf4cc0bce7b76d59b2a56abbd7391e2fe775c0f6830e7a6cb0c0458df91",
+      "bytes": 15097,
+      "origin": "Generated locally by examples/test_run/run.py; no external data"
+    },
+    "expected/checks.json": {
+      "sha256": "d64d8ee707bb5bfdb0eb6e3a6aed1907c744ee7c429f48d7c0322f8e8a53f410",
+      "bytes": 1199,
+      "origin": "Generated locally by examples/test_run/run.py; no external data"
+    },
+    "expected/provenance.json": {
+      "sha256": "57c63235c46fbbda8bfa8d34549b90cb1fab6680167c8ac43f29c063338fdc75",
+      "bytes": 570,
+      "origin": "Generated locally by examples/test_run/run.py; no external data"
+    }
+  }
+}

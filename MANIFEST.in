@@ -1,0 +1,13 @@
+include LICENSE CITATION.cff CHANGELOG.md README.md
+include .gitattributes .gitignore
+include RELEASE_STATUS.md
+recursive-include docs *.md
+include docs/USER_MANUAL.pdf
+recursive-include examples *.py *.ipynb
+recursive-include examples/test_run *.md *.csv *.json *.png
+recursive-include tests *.py
+recursive-include tools *.py
+include tools/release_assets.json
+recursive-include .github/workflows *.yml
+global-exclude *.pyc
+global-exclude __pycache__
